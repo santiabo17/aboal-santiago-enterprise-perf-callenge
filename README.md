@@ -4,6 +4,12 @@ Este repositorio contiene los planes de prueba, datos, fragmentos de configuraci
 
 ---
 
+# ACLARACIÓN
+
+Luego de varios intentos, y por el bien de mi humilde computador, decidí solo ejecutar una carga de 30.000 usuarios (6 loops de 5.000). Los informes estan desarrollados en base a la respuesta del sistema a esa carga.
+
+---
+
 ## Estructura del proyecto
 
 ```text
